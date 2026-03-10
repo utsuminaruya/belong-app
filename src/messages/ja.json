@@ -1,0 +1,236 @@
+{
+  "common": {
+    "appName": "Belong",
+    "tagline": "ひとりじゃない、ここが居場所",
+    "login": "ログイン",
+    "register": "新規登録",
+    "logout": "ログアウト",
+    "home": "ホーム",
+    "community": "コミュニティ",
+    "events": "イベント",
+    "aiChat": "AIチャット",
+    "profile": "プロフィール",
+    "settings": "設定",
+    "search": "検索",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "next": "次へ",
+    "back": "戻る",
+    "submit": "送信",
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "success": "成功しました",
+    "close": "閉じる",
+    "seeMore": "もっと見る",
+    "joinNow": "今すぐ参加"
+  },
+  "landing": {
+    "hero": {
+      "title": "ひとりじゃない。ここが、あなたの居場所。",
+      "subtitle": "日本で暮らす外国人のための、つながり・支援・成長のプラットフォーム",
+      "cta": "無料で始める"
+    },
+    "features": {
+      "community": {
+        "title": "多文化コミュニティ",
+        "description": "同じ国籍・地域・業界の仲間とつながり、情報交換や助け合いができます"
+      },
+      "aiSupport": {
+        "title": "AI多言語サポート",
+        "description": "ビザ、医療、生活の悩みを母国語でAIに相談できます"
+      },
+      "events": {
+        "title": "イベント・交流会",
+        "description": "オンライン・オフラインの交流会やワークショップに参加できます"
+      },
+      "career": {
+        "title": "キャリア支援",
+        "description": "日本でのキャリアアップや就職活動をサポートします"
+      }
+    },
+    "diagnosis": {
+      "title": "孤独感セルフチェック",
+      "description": "簡単な5つの質問で、あなたの状況を確認してみましょう",
+      "start": "セルフチェックを始める",
+      "question1": "仲間がいないと感じることはどれくらいありますか？",
+      "question2": "疎外されていると感じることはどれくらいありますか？",
+      "question3": "他の人から孤立していると感じることはどれくらいありますか？",
+      "question4": "ひとりぼっちだと感じることはどれくらいありますか？",
+      "question5": "友達を作ることが難しいと感じることはどれくらいありますか？",
+      "never": "全くない",
+      "rarely": "めったにない",
+      "sometimes": "時々ある",
+      "often": "よくある",
+      "always": "いつもある",
+      "result": {
+        "low": "あなたの孤独感スコアは低めです。今の社会的つながりを大切にしましょう。Belongでさらに交流の幅を広げてみませんか？",
+        "medium": "あなたの孤独感スコアは中程度です。もう少しつながりを増やすと、より快適に過ごせるかもしれません。Belongのコミュニティに参加してみましょう。",
+        "high": "あなたの孤独感スコアは高めです。ひとりで悩まないでください。Belongのコミュニティやサポートがあなたの力になります。"
+      }
+    },
+    "pricing": {
+      "title": "料金プラン",
+      "free": {
+        "name": "FREE",
+        "price": "¥0/月",
+        "features": ["コミュニティ閲覧", "AIチャット（月5回）", "イベント情報閲覧"]
+      },
+      "basic": {
+        "name": "BASIC",
+        "price": "¥500/月",
+        "features": ["コミュニティ参加・投稿", "AIチャット（月30回）", "イベント参加", "孤独感セルフチェック"]
+      },
+      "standard": {
+        "name": "STANDARD",
+        "price": "¥1,500/月",
+        "features": ["全コミュニティアクセス", "AIチャット無制限", "イベント優先参加", "メンタルヘルスサポート", "キャリア相談"]
+      },
+      "premium": {
+        "name": "PREMIUM",
+        "price": "¥3,000/月",
+        "features": ["全機能アクセス", "AIチャット無制限（優先応答）", "1対1メンタリング", "専門家相談", "キャリアマッチング", "優先カスタマーサポート"]
+      }
+    },
+    "testimonials": {
+      "title": "利用者の声",
+      "items": [
+        {
+          "name": "グエン・ティ・ハン",
+          "country": "ベトナム",
+          "text": "来日して3年、ずっと孤独を感じていました。Belongで同じベトナム人のコミュニティに参加して、友達ができました。今は毎週末みんなと集まっています。"
+        },
+        {
+          "name": "チャン・ウェイ",
+          "country": "中国",
+          "text": "日本語がまだ十分ではなく、役所の手続きに困っていました。AIチャットで中国語で相談でき、とても助かりました。"
+        },
+        {
+          "name": "アンドレ・サントス",
+          "country": "ブラジル",
+          "text": "日本でのキャリアに悩んでいた時、Belongのイベントで同じ業界の人と出会えました。今は転職にも成功し、とても感謝しています。"
+        }
+      ]
+    },
+    "trust": {
+      "title": "安心・安全への取り組み",
+      "registration": "本人確認済みユーザーのみ参加可能",
+      "nurse": "看護師・カウンセラーによるサポート体制",
+      "support": "24時間多言語サポート対応"
+    }
+  },
+  "auth": {
+    "loginTitle": "ログイン",
+    "registerTitle": "新規登録",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "confirmPassword": "パスワード確認",
+    "forgotPassword": "パスワードを忘れた方",
+    "loginWithLine": "LINEでログイン",
+    "loginWithFacebook": "Facebookでログイン",
+    "noAccount": "アカウントをお持ちでない方",
+    "hasAccount": "すでにアカウントをお持ちの方",
+    "orContinueWith": "または"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "基本情報を教えてください",
+      "name": "お名前",
+      "nationality": "国籍",
+      "nativeLanguage": "母国語"
+    },
+    "step2": {
+      "title": "日本での生活について",
+      "yearsInJapan": "日本在住年数",
+      "visaType": "ビザの種類",
+      "prefecture": "お住まいの都道府県"
+    },
+    "step3": {
+      "title": "興味のあるコミュニティを選びましょう",
+      "description": "あなたに合ったコミュニティをおすすめします。複数選択できます。"
+    },
+    "step4": {
+      "title": "困っていることはありますか？",
+      "description": "あなたに必要なサポートを提供するために教えてください。"
+    },
+    "step5": {
+      "title": "準備完了！",
+      "description": "設定が完了しました。Belongで新しいつながりを見つけましょう。"
+    },
+    "progress": "ステップ {current}/{total}"
+  },
+  "home": {
+    "greeting": "こんにちは、{name}さん",
+    "todayMessage": "今日も頑張っていますね。あなたは一人じゃありませんよ。",
+    "mood": {
+      "title": "今日の気分はどうですか？",
+      "great": "とても良い",
+      "good": "良い",
+      "okay": "普通",
+      "bad": "あまり良くない",
+      "terrible": "とても悪い"
+    },
+    "recentActivity": "最近のアクティビティ",
+    "upcomingEvents": "今後のイベント",
+    "quickActions": "クイックアクション"
+  },
+  "community": {
+    "title": "コミュニティ",
+    "join": "参加する",
+    "leave": "退出する",
+    "members": "メンバー",
+    "channels": "チャンネル",
+    "sendMessage": "メッセージを送信",
+    "typeMessage": "メッセージを入力...",
+    "translate": "翻訳する",
+    "helpButton": "助けを求める",
+    "categories": {
+      "nationality": "国籍別",
+      "region": "地域別",
+      "industry": "業界別",
+      "interest": "趣味・関心",
+      "support": "サポート",
+      "newcomer": "新来者"
+    }
+  },
+  "aiChat": {
+    "title": "AIサポートチャット",
+    "subtitle": "ビザ、医療、生活のことなど、何でも母国語で相談できます",
+    "placeholder": "何かお困りですか？お気軽にどうぞ...",
+    "thinking": "考え中...",
+    "suggestions": [
+      "在留資格の更新手続きについて教えて",
+      "近くの病院で外国語対応のところを探して",
+      "確定申告のやり方を教えて",
+      "子どもの学校入学の手続きについて"
+    ]
+  },
+  "events": {
+    "title": "イベント",
+    "upcoming": "今後のイベント",
+    "past": "過去のイベント",
+    "register": "参加する",
+    "registered": "参加登録済み",
+    "attendees": "参加者",
+    "online": "オンライン",
+    "inPerson": "対面",
+    "hybrid": "ハイブリッド",
+    "free": "無料",
+    "types": {
+      "meetup": "交流会",
+      "workshop": "ワークショップ",
+      "careerFair": "就職フェア",
+      "cultural": "文化イベント",
+      "nihongo": "日本語教室",
+      "mentalHealth": "メンタルヘルス",
+      "newcomer": "新来者歓迎会"
+    }
+  },
+  "profile": {
+    "title": "プロフィール",
+    "editProfile": "プロフィールを編集",
+    "subscription": "サブスクリプション",
+    "currentPlan": "現在のプラン",
+    "upgradePlan": "プランをアップグレード",
+    "lonelinessScore": "孤独感スコア"
+  }
+}

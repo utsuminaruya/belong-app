@@ -1,0 +1,310 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ===== ユーザー =====
+model User {
+  id                String           @id @default(cuid())
+  email             String           @unique
+  name              String
+  nameKana          String?
+  nationality       String
+  nativeLanguage    String
+  japaneseLevel     String?
+  currentVisa       String?
+  prefecture        String?
+  city              String?
+  occupation        String?
+  industry          String?
+  avatarUrl         String?
+  bio               String?          @db.Text
+  phoneNumber       String?
+  lineId            String?
+  facebookId        String?
+  lonelinessScore   Int?
+  lastAssessmentAt  DateTime?
+  subscriptionTier  SubscriptionTier @default(FREE)
+  stripeCustomerId  String?
+  stripeSubId       String?
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+  lastActiveAt      DateTime         @default(now())
+
+  communityMembers CommunityMember[]
+  messages         Message[]
+  eventAttendees   EventAttendee[]
+  aiChatSessions   AiChatSession[]
+  careerProfile    CareerProfile?
+  supportTickets   SupportTicket[]
+  notifications    Notification[]
+
+  @@index([nationality])
+  @@index([prefecture])
+  @@index([subscriptionTier])
+}
+
+enum SubscriptionTier {
+  FREE
+  BASIC
+  STANDARD
+  PREMIUM
+}
+
+// ===== コミュニティ =====
+model Community {
+  id            String          @id @default(cuid())
+  name          String
+  nameJa        String?
+  description   String          @db.Text
+  descriptionJa String?         @db.Text
+  type          CommunityType
+  language      String
+  nationality   String?
+  prefecture    String?
+  industry      String?
+  iconUrl       String?
+  bannerUrl     String?
+  isActive      Boolean         @default(true)
+  memberCount   Int             @default(0)
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+
+  members  CommunityMember[]
+  channels Channel[]
+
+  @@index([type])
+  @@index([nationality])
+}
+
+enum CommunityType {
+  NATIONALITY
+  REGION
+  INDUSTRY
+  INTEREST
+  SUPPORT
+  NEWCOMER
+}
+
+model CommunityMember {
+  id          String     @id @default(cuid())
+  userId      String
+  communityId String
+  role        MemberRole @default(MEMBER)
+  joinedAt    DateTime   @default(now())
+
+  user      User      @relation(fields: [userId], references: [id])
+  community Community @relation(fields: [communityId], references: [id])
+
+  @@unique([userId, communityId])
+}
+
+enum MemberRole {
+  MEMBER
+  MODERATOR
+  ADMIN
+}
+
+model Channel {
+  id          String      @id @default(cuid())
+  communityId String
+  name        String
+  description String?
+  type        ChannelType @default(TEXT)
+
+  community Community @relation(fields: [communityId], references: [id])
+  messages  Message[]
+
+  @@index([communityId])
+}
+
+enum ChannelType {
+  TEXT
+  VOICE
+  ANNOUNCEMENT
+  HELP
+}
+
+model Message {
+  id                String   @id @default(cuid())
+  channelId         String
+  userId            String
+  content           String   @db.Text
+  language          String?
+  translatedContent Json?
+  parentId          String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  channel Channel  @relation(fields: [channelId], references: [id])
+  user    User     @relation(fields: [userId], references: [id])
+  parent  Message? @relation("MessageThread", fields: [parentId], references: [id])
+  replies Message[] @relation("MessageThread")
+
+  @@index([channelId, createdAt])
+}
+
+// ===== イベント =====
+model Event {
+  id               String      @id @default(cuid())
+  title            String
+  titleJa          String?
+  description      String      @db.Text
+  descriptionJa    String?     @db.Text
+  type             EventType
+  format           EventFormat
+  date             DateTime
+  endDate          DateTime?
+  location         String?
+  locationUrl      String?
+  onlineUrl        String?
+  maxAttendees     Int?
+  currentAttendees Int         @default(0)
+  imageUrl         String?
+  fee              Int         @default(0)
+  language         String[]
+  createdAt        DateTime    @default(now())
+  updatedAt        DateTime    @updatedAt
+
+  attendees EventAttendee[]
+
+  @@index([date])
+  @@index([type])
+}
+
+enum EventType {
+  MEETUP
+  WORKSHOP
+  CAREER_FAIR
+  CULTURAL
+  NIHONGO
+  MENTAL_HEALTH
+  NEWCOMER
+}
+
+enum EventFormat {
+  IN_PERSON
+  ONLINE
+  HYBRID
+}
+
+model EventAttendee {
+  id      String         @id @default(cuid())
+  eventId String
+  userId  String
+  status  AttendeeStatus @default(REGISTERED)
+
+  event Event @relation(fields: [eventId], references: [id])
+  user  User  @relation(fields: [userId], references: [id])
+
+  @@unique([eventId, userId])
+}
+
+enum AttendeeStatus {
+  REGISTERED
+  CONFIRMED
+  CANCELLED
+  ATTENDED
+}
+
+// ===== AIチャット =====
+model AiChatSession {
+  id        String          @id @default(cuid())
+  userId    String
+  topic     String?
+  language  String
+  mood      String?
+  createdAt DateTime        @default(now())
+  updatedAt DateTime        @updatedAt
+
+  user     User            @relation(fields: [userId], references: [id])
+  messages AiChatMessage[]
+
+  @@index([userId, createdAt])
+}
+
+model AiChatMessage {
+  id        String        @id @default(cuid())
+  sessionId String
+  role      String
+  content   String        @db.Text
+  metadata  Json?
+  createdAt DateTime      @default(now())
+
+  session AiChatSession @relation(fields: [sessionId], references: [id])
+
+  @@index([sessionId, createdAt])
+}
+
+// ===== キャリア =====
+model CareerProfile {
+  id             String   @id @default(cuid())
+  userId         String   @unique
+  currentJob     String?
+  desiredJob     String?
+  skills         String[]
+  certifications String[]
+  yearsInJapan   Int?
+  workExperience Json?
+  resumeUrl      String?
+  isOpenToOffers Boolean  @default(false)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+// ===== サポート =====
+model SupportTicket {
+  id          String         @id @default(cuid())
+  userId      String
+  category    TicketCategory
+  subject     String
+  description String         @db.Text
+  status      TicketStatus   @default(OPEN)
+  language    String
+  assignedTo  String?
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+
+  user User @relation(fields: [userId], references: [id])
+
+  @@index([status])
+}
+
+enum TicketCategory {
+  MEDICAL
+  LEGAL
+  VISA
+  HOUSING
+  WORK
+  MENTAL_HEALTH
+  OTHER
+}
+
+enum TicketStatus {
+  OPEN
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+}
+
+// ===== 通知 =====
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String
+  type      String
+  title     String
+  body      String
+  link      String?
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+
+  @@index([userId, isRead])
+}

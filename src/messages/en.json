@@ -1,0 +1,236 @@
+{
+  "common": {
+    "appName": "Belong",
+    "tagline": "You're not alone. This is where you belong.",
+    "login": "Log In",
+    "register": "Sign Up",
+    "logout": "Log Out",
+    "home": "Home",
+    "community": "Community",
+    "events": "Events",
+    "aiChat": "AI Chat",
+    "profile": "Profile",
+    "settings": "Settings",
+    "search": "Search",
+    "cancel": "Cancel",
+    "save": "Save",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "close": "Close",
+    "seeMore": "See More",
+    "joinNow": "Join Now"
+  },
+  "landing": {
+    "hero": {
+      "title": "You're not alone. This is where you belong.",
+      "subtitle": "A platform for connection, support, and growth for foreigners living in Japan",
+      "cta": "Get Started for Free"
+    },
+    "features": {
+      "community": {
+        "title": "Multicultural Community",
+        "description": "Connect with people of the same nationality, region, or industry to share information and help each other"
+      },
+      "aiSupport": {
+        "title": "AI Multilingual Support",
+        "description": "Consult our AI about visas, healthcare, and daily life issues in your native language"
+      },
+      "events": {
+        "title": "Events & Meetups",
+        "description": "Join online and in-person meetups, workshops, and social events"
+      },
+      "career": {
+        "title": "Career Support",
+        "description": "Get support for career advancement and job hunting in Japan"
+      }
+    },
+    "diagnosis": {
+      "title": "Loneliness Self-Check",
+      "description": "Take a quick 5-question assessment to understand your situation",
+      "start": "Start Self-Check",
+      "question1": "How often do you feel that you lack companionship?",
+      "question2": "How often do you feel left out?",
+      "question3": "How often do you feel isolated from others?",
+      "question4": "How often do you feel alone?",
+      "question5": "How often do you find it difficult to make friends?",
+      "never": "Never",
+      "rarely": "Rarely",
+      "sometimes": "Sometimes",
+      "often": "Often",
+      "always": "Always",
+      "result": {
+        "low": "Your loneliness score is low. Cherish your current social connections. Why not expand your network even further with Belong?",
+        "medium": "Your loneliness score is moderate. Building a few more connections could help you feel more comfortable. Try joining a Belong community.",
+        "high": "Your loneliness score is high. You don't have to struggle alone. Belong's community and support are here to help you."
+      }
+    },
+    "pricing": {
+      "title": "Pricing Plans",
+      "free": {
+        "name": "FREE",
+        "price": "¥0/month",
+        "features": ["Browse communities", "AI Chat (5 times/month)", "View event information"]
+      },
+      "basic": {
+        "name": "BASIC",
+        "price": "¥500/month",
+        "features": ["Join & post in communities", "AI Chat (30 times/month)", "Event participation", "Loneliness self-check"]
+      },
+      "standard": {
+        "name": "STANDARD",
+        "price": "¥1,500/month",
+        "features": ["Full community access", "Unlimited AI Chat", "Priority event registration", "Mental health support", "Career consultation"]
+      },
+      "premium": {
+        "name": "PREMIUM",
+        "price": "¥3,000/month",
+        "features": ["All features included", "Unlimited AI Chat (priority response)", "1-on-1 mentoring", "Expert consultation", "Career matching", "Priority customer support"]
+      }
+    },
+    "testimonials": {
+      "title": "User Testimonials",
+      "items": [
+        {
+          "name": "Nguyen Thi Hanh",
+          "country": "Vietnam",
+          "text": "I had been feeling lonely for 3 years since coming to Japan. I joined a Vietnamese community on Belong and made friends. Now we meet up every weekend."
+        },
+        {
+          "name": "Zhang Wei",
+          "country": "China",
+          "text": "My Japanese wasn't good enough, and I was struggling with government paperwork. Being able to consult in Chinese through the AI chat was a huge help."
+        },
+        {
+          "name": "Andre Santos",
+          "country": "Brazil",
+          "text": "When I was struggling with my career in Japan, I met people in the same industry at a Belong event. I've since successfully changed jobs and I'm very grateful."
+        }
+      ]
+    },
+    "trust": {
+      "title": "Safety & Security Commitment",
+      "registration": "Only verified users can participate",
+      "nurse": "Support from nurses and counselors",
+      "support": "24/7 multilingual support available"
+    }
+  },
+  "auth": {
+    "loginTitle": "Log In",
+    "registerTitle": "Sign Up",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "loginWithLine": "Log in with LINE",
+    "loginWithFacebook": "Log in with Facebook",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "orContinueWith": "Or continue with"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Tell us about yourself",
+      "name": "Your Name",
+      "nationality": "Nationality",
+      "nativeLanguage": "Native Language"
+    },
+    "step2": {
+      "title": "About your life in Japan",
+      "yearsInJapan": "Years in Japan",
+      "visaType": "Visa Type",
+      "prefecture": "Prefecture of Residence"
+    },
+    "step3": {
+      "title": "Choose communities that interest you",
+      "description": "We'll recommend communities that match your interests. You can select multiple."
+    },
+    "step4": {
+      "title": "What are you struggling with?",
+      "description": "Tell us so we can provide the support you need."
+    },
+    "step5": {
+      "title": "All set!",
+      "description": "Setup is complete. Let's find new connections on Belong."
+    },
+    "progress": "Step {current}/{total}"
+  },
+  "home": {
+    "greeting": "Hello, {name}",
+    "todayMessage": "You're doing great today. Remember, you're not alone.",
+    "mood": {
+      "title": "How are you feeling today?",
+      "great": "Great",
+      "good": "Good",
+      "okay": "Okay",
+      "bad": "Not so good",
+      "terrible": "Terrible"
+    },
+    "recentActivity": "Recent Activity",
+    "upcomingEvents": "Upcoming Events",
+    "quickActions": "Quick Actions"
+  },
+  "community": {
+    "title": "Community",
+    "join": "Join",
+    "leave": "Leave",
+    "members": "Members",
+    "channels": "Channels",
+    "sendMessage": "Send Message",
+    "typeMessage": "Type a message...",
+    "translate": "Translate",
+    "helpButton": "Ask for Help",
+    "categories": {
+      "nationality": "By Nationality",
+      "region": "By Region",
+      "industry": "By Industry",
+      "interest": "Hobbies & Interests",
+      "support": "Support",
+      "newcomer": "Newcomers"
+    }
+  },
+  "aiChat": {
+    "title": "AI Support Chat",
+    "subtitle": "Ask about visas, healthcare, daily life, and more in your native language",
+    "placeholder": "Need help with something? Feel free to ask...",
+    "thinking": "Thinking...",
+    "suggestions": [
+      "Tell me about the residence status renewal process",
+      "Find hospitals nearby that offer foreign language support",
+      "How do I file a tax return?",
+      "Tell me about the school enrollment process for my child"
+    ]
+  },
+  "events": {
+    "title": "Events",
+    "upcoming": "Upcoming Events",
+    "past": "Past Events",
+    "register": "Register",
+    "registered": "Registered",
+    "attendees": "Attendees",
+    "online": "Online",
+    "inPerson": "In-Person",
+    "hybrid": "Hybrid",
+    "free": "Free",
+    "types": {
+      "meetup": "Meetup",
+      "workshop": "Workshop",
+      "careerFair": "Career Fair",
+      "cultural": "Cultural Event",
+      "nihongo": "Japanese Class",
+      "mentalHealth": "Mental Health",
+      "newcomer": "Newcomer Welcome"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "editProfile": "Edit Profile",
+    "subscription": "Subscription",
+    "currentPlan": "Current Plan",
+    "upgradePlan": "Upgrade Plan",
+    "lonelinessScore": "Loneliness Score"
+  }
+}

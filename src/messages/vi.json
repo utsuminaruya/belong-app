@@ -1,0 +1,236 @@
+{
+  "common": {
+    "appName": "Belong",
+    "tagline": "Bạn không cô đơn. Đây là nơi bạn thuộc về.",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "logout": "Đăng xuất",
+    "home": "Trang chủ",
+    "community": "Cộng đồng",
+    "events": "Sự kiện",
+    "aiChat": "Trò chuyện AI",
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt",
+    "search": "Tìm kiếm",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "next": "Tiếp theo",
+    "back": "Quay lại",
+    "submit": "Gửi",
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "success": "Thành công",
+    "close": "Đóng",
+    "seeMore": "Xem thêm",
+    "joinNow": "Tham gia ngay"
+  },
+  "landing": {
+    "hero": {
+      "title": "Bạn không cô đơn. Đây là nơi bạn thuộc về.",
+      "subtitle": "Nền tảng kết nối, hỗ trợ và phát triển dành cho người nước ngoài sống tại Nhật Bản",
+      "cta": "Bắt đầu miễn phí"
+    },
+    "features": {
+      "community": {
+        "title": "Cộng đồng đa văn hóa",
+        "description": "Kết nối với những người cùng quốc tịch, khu vực hoặc ngành nghề để chia sẻ thông tin và hỗ trợ lẫn nhau"
+      },
+      "aiSupport": {
+        "title": "Hỗ trợ AI đa ngôn ngữ",
+        "description": "Tư vấn với AI về visa, y tế và các vấn đề cuộc sống bằng tiếng mẹ đẻ của bạn"
+      },
+      "events": {
+        "title": "Sự kiện & Giao lưu",
+        "description": "Tham gia các buổi gặp gỡ, hội thảo và sự kiện giao lưu trực tuyến và trực tiếp"
+      },
+      "career": {
+        "title": "Hỗ trợ nghề nghiệp",
+        "description": "Nhận hỗ trợ thăng tiến nghề nghiệp và tìm việc làm tại Nhật Bản"
+      }
+    },
+    "diagnosis": {
+      "title": "Tự kiểm tra mức độ cô đơn",
+      "description": "Trả lời nhanh 5 câu hỏi để hiểu tình trạng của bạn",
+      "start": "Bắt đầu kiểm tra",
+      "question1": "Bạn có thường cảm thấy thiếu bạn bè không?",
+      "question2": "Bạn có thường cảm thấy bị bỏ rơi không?",
+      "question3": "Bạn có thường cảm thấy bị cô lập với mọi người không?",
+      "question4": "Bạn có thường cảm thấy cô đơn không?",
+      "question5": "Bạn có thường cảm thấy khó kết bạn không?",
+      "never": "Không bao giờ",
+      "rarely": "Hiếm khi",
+      "sometimes": "Thỉnh thoảng",
+      "often": "Thường xuyên",
+      "always": "Luôn luôn",
+      "result": {
+        "low": "Điểm cô đơn của bạn ở mức thấp. Hãy trân trọng các mối quan hệ xã hội hiện tại. Bạn có muốn mở rộng thêm kết nối với Belong không?",
+        "medium": "Điểm cô đơn của bạn ở mức trung bình. Xây dựng thêm vài kết nối có thể giúp bạn cảm thấy thoải mái hơn. Hãy thử tham gia cộng đồng Belong.",
+        "high": "Điểm cô đơn của bạn ở mức cao. Bạn không phải đối mặt một mình. Cộng đồng và sự hỗ trợ của Belong luôn sẵn sàng giúp đỡ bạn."
+      }
+    },
+    "pricing": {
+      "title": "Bảng giá",
+      "free": {
+        "name": "FREE",
+        "price": "¥0/tháng",
+        "features": ["Xem cộng đồng", "Trò chuyện AI (5 lần/tháng)", "Xem thông tin sự kiện"]
+      },
+      "basic": {
+        "name": "BASIC",
+        "price": "¥500/tháng",
+        "features": ["Tham gia & đăng bài cộng đồng", "Trò chuyện AI (30 lần/tháng)", "Tham gia sự kiện", "Tự kiểm tra mức độ cô đơn"]
+      },
+      "standard": {
+        "name": "STANDARD",
+        "price": "¥1.500/tháng",
+        "features": ["Truy cập toàn bộ cộng đồng", "Trò chuyện AI không giới hạn", "Đăng ký sự kiện ưu tiên", "Hỗ trợ sức khỏe tâm thần", "Tư vấn nghề nghiệp"]
+      },
+      "premium": {
+        "name": "PREMIUM",
+        "price": "¥3.000/tháng",
+        "features": ["Tất cả tính năng", "Trò chuyện AI không giới hạn (phản hồi ưu tiên)", "Cố vấn 1-1", "Tư vấn chuyên gia", "Kết nối nghề nghiệp", "Hỗ trợ khách hàng ưu tiên"]
+      }
+    },
+    "testimonials": {
+      "title": "Cảm nhận của người dùng",
+      "items": [
+        {
+          "name": "Nguyễn Thị Hạnh",
+          "country": "Việt Nam",
+          "text": "Tôi đã cảm thấy cô đơn suốt 3 năm kể từ khi đến Nhật. Tôi tham gia cộng đồng người Việt trên Belong và đã có bạn bè. Giờ chúng tôi gặp nhau mỗi cuối tuần."
+        },
+        {
+          "name": "Trương Vĩ",
+          "country": "Trung Quốc",
+          "text": "Tiếng Nhật của tôi chưa đủ giỏi và tôi gặp khó khăn với các thủ tục hành chính. Được tư vấn bằng tiếng Trung qua AI chat thực sự rất hữu ích."
+        },
+        {
+          "name": "Andre Santos",
+          "country": "Brazil",
+          "text": "Khi tôi đang loay hoay với sự nghiệp ở Nhật, tôi đã gặp được người cùng ngành tại sự kiện Belong. Tôi đã đổi việc thành công và rất biết ơn."
+        }
+      ]
+    },
+    "trust": {
+      "title": "Cam kết an toàn & bảo mật",
+      "registration": "Chỉ người dùng đã xác minh mới được tham gia",
+      "nurse": "Hỗ trợ từ y tá và chuyên gia tâm lý",
+      "support": "Hỗ trợ đa ngôn ngữ 24/7"
+    }
+  },
+  "auth": {
+    "loginTitle": "Đăng nhập",
+    "registerTitle": "Đăng ký",
+    "email": "Địa chỉ email",
+    "password": "Mật khẩu",
+    "confirmPassword": "Xác nhận mật khẩu",
+    "forgotPassword": "Quên mật khẩu?",
+    "loginWithLine": "Đăng nhập bằng LINE",
+    "loginWithFacebook": "Đăng nhập bằng Facebook",
+    "noAccount": "Chưa có tài khoản?",
+    "hasAccount": "Đã có tài khoản?",
+    "orContinueWith": "Hoặc tiếp tục với"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Hãy cho chúng tôi biết về bạn",
+      "name": "Tên của bạn",
+      "nationality": "Quốc tịch",
+      "nativeLanguage": "Ngôn ngữ mẹ đẻ"
+    },
+    "step2": {
+      "title": "Về cuộc sống của bạn tại Nhật Bản",
+      "yearsInJapan": "Số năm sống tại Nhật",
+      "visaType": "Loại visa",
+      "prefecture": "Tỉnh cư trú"
+    },
+    "step3": {
+      "title": "Chọn cộng đồng bạn quan tâm",
+      "description": "Chúng tôi sẽ gợi ý cộng đồng phù hợp với bạn. Bạn có thể chọn nhiều."
+    },
+    "step4": {
+      "title": "Bạn đang gặp khó khăn gì?",
+      "description": "Hãy cho chúng tôi biết để cung cấp hỗ trợ phù hợp."
+    },
+    "step5": {
+      "title": "Sẵn sàng!",
+      "description": "Thiết lập hoàn tất. Hãy tìm kết nối mới trên Belong."
+    },
+    "progress": "Bước {current}/{total}"
+  },
+  "home": {
+    "greeting": "Xin chào, {name}",
+    "todayMessage": "Bạn đang làm tốt lắm. Hãy nhớ rằng bạn không cô đơn.",
+    "mood": {
+      "title": "Hôm nay bạn cảm thấy thế nào?",
+      "great": "Rất tốt",
+      "good": "Tốt",
+      "okay": "Bình thường",
+      "bad": "Không tốt lắm",
+      "terrible": "Rất tệ"
+    },
+    "recentActivity": "Hoạt động gần đây",
+    "upcomingEvents": "Sự kiện sắp tới",
+    "quickActions": "Thao tác nhanh"
+  },
+  "community": {
+    "title": "Cộng đồng",
+    "join": "Tham gia",
+    "leave": "Rời khỏi",
+    "members": "Thành viên",
+    "channels": "Kênh",
+    "sendMessage": "Gửi tin nhắn",
+    "typeMessage": "Nhập tin nhắn...",
+    "translate": "Dịch",
+    "helpButton": "Yêu cầu trợ giúp",
+    "categories": {
+      "nationality": "Theo quốc tịch",
+      "region": "Theo khu vực",
+      "industry": "Theo ngành nghề",
+      "interest": "Sở thích",
+      "support": "Hỗ trợ",
+      "newcomer": "Người mới"
+    }
+  },
+  "aiChat": {
+    "title": "Trò chuyện hỗ trợ AI",
+    "subtitle": "Hỏi về visa, y tế, cuộc sống hàng ngày và nhiều hơn nữa bằng tiếng mẹ đẻ của bạn",
+    "placeholder": "Bạn cần giúp gì? Đừng ngại hỏi...",
+    "thinking": "Đang suy nghĩ...",
+    "suggestions": [
+      "Hướng dẫn gia hạn tư cách lưu trú",
+      "Tìm bệnh viện gần đây có hỗ trợ tiếng nước ngoài",
+      "Cách khai thuế thu nhập",
+      "Thủ tục nhập học cho con"
+    ]
+  },
+  "events": {
+    "title": "Sự kiện",
+    "upcoming": "Sự kiện sắp tới",
+    "past": "Sự kiện đã qua",
+    "register": "Đăng ký",
+    "registered": "Đã đăng ký",
+    "attendees": "Người tham dự",
+    "online": "Trực tuyến",
+    "inPerson": "Trực tiếp",
+    "hybrid": "Kết hợp",
+    "free": "Miễn phí",
+    "types": {
+      "meetup": "Giao lưu",
+      "workshop": "Hội thảo",
+      "careerFair": "Hội chợ việc làm",
+      "cultural": "Sự kiện văn hóa",
+      "nihongo": "Lớp tiếng Nhật",
+      "mentalHealth": "Sức khỏe tâm thần",
+      "newcomer": "Chào đón người mới"
+    }
+  },
+  "profile": {
+    "title": "Hồ sơ",
+    "editProfile": "Chỉnh sửa hồ sơ",
+    "subscription": "Đăng ký gói",
+    "currentPlan": "Gói hiện tại",
+    "upgradePlan": "Nâng cấp gói",
+    "lonelinessScore": "Điểm cô đơn"
+  }
+}

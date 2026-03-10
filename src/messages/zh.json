@@ -1,0 +1,236 @@
+{
+  "common": {
+    "appName": "Belong",
+    "tagline": "你并不孤单。这里就是你的归属。",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录",
+    "home": "首页",
+    "community": "社区",
+    "events": "活动",
+    "aiChat": "AI聊天",
+    "profile": "个人资料",
+    "settings": "设置",
+    "search": "搜索",
+    "cancel": "取消",
+    "save": "保存",
+    "next": "下一步",
+    "back": "返回",
+    "submit": "提交",
+    "loading": "加载中...",
+    "error": "发生错误",
+    "success": "操作成功",
+    "close": "关闭",
+    "seeMore": "查看更多",
+    "joinNow": "立即加入"
+  },
+  "landing": {
+    "hero": {
+      "title": "你并不孤单。这里就是你的归属。",
+      "subtitle": "为在日外国人打造的连接、支持与成长平台",
+      "cta": "免费开始"
+    },
+    "features": {
+      "community": {
+        "title": "多元文化社区",
+        "description": "与相同国籍、地区或行业的人建立联系，分享信息、互相帮助"
+      },
+      "aiSupport": {
+        "title": "AI多语言支持",
+        "description": "用母语向AI咨询签证、医疗和日常生活问题"
+      },
+      "events": {
+        "title": "活动与交流会",
+        "description": "参加线上和线下的交流会、研讨会和社交活动"
+      },
+      "career": {
+        "title": "职业支持",
+        "description": "获得在日本的职业发展和求职支持"
+      }
+    },
+    "diagnosis": {
+      "title": "孤独感自测",
+      "description": "回答5个简单问题，了解你的状况",
+      "start": "开始自测",
+      "question1": "你有多经常觉得自己缺少伙伴？",
+      "question2": "你有多经常觉得自己被排斥？",
+      "question3": "你有多经常觉得自己与他人隔绝？",
+      "question4": "你有多经常觉得孤独？",
+      "question5": "你有多经常觉得交朋友很困难？",
+      "never": "从不",
+      "rarely": "很少",
+      "sometimes": "有时",
+      "often": "经常",
+      "always": "总是",
+      "result": {
+        "low": "你的孤独感评分较低。请珍惜当前的社交关系。要不要通过Belong进一步扩展你的社交圈？",
+        "medium": "你的孤独感评分中等。再多建立一些联系可能会让你感觉更舒适。试试加入Belong社区吧。",
+        "high": "你的孤独感评分较高。你不必独自面对。Belong的社区和支持随时为你提供帮助。"
+      }
+    },
+    "pricing": {
+      "title": "价格方案",
+      "free": {
+        "name": "FREE",
+        "price": "¥0/月",
+        "features": ["浏览社区", "AI聊天（每月5次）", "查看活动信息"]
+      },
+      "basic": {
+        "name": "BASIC",
+        "price": "¥500/月",
+        "features": ["加入社区并发帖", "AI聊天（每月30次）", "参加活动", "孤独感自测"]
+      },
+      "standard": {
+        "name": "STANDARD",
+        "price": "¥1,500/月",
+        "features": ["完整社区访问", "无限AI聊天", "优先活动报名", "心理健康支持", "职业咨询"]
+      },
+      "premium": {
+        "name": "PREMIUM",
+        "price": "¥3,000/月",
+        "features": ["所有功能", "无限AI聊天（优先响应）", "一对一辅导", "专家咨询", "职业匹配", "优先客户支持"]
+      }
+    },
+    "testimonials": {
+      "title": "用户心声",
+      "items": [
+        {
+          "name": "阮氏幸",
+          "country": "越南",
+          "text": "来日本3年一直感到孤独。在Belong加入了越南人社区后交到了朋友。现在每个周末大家都会聚在一起。"
+        },
+        {
+          "name": "张伟",
+          "country": "中国",
+          "text": "我的日语还不够好，办理行政手续很困难。能通过AI聊天用中文咨询，真的帮了大忙。"
+        },
+        {
+          "name": "安德烈·桑托斯",
+          "country": "巴西",
+          "text": "在日本为职业发展烦恼时，在Belong活动上遇到了同行业的人。后来成功换了工作，非常感激。"
+        }
+      ]
+    },
+    "trust": {
+      "title": "安全与保障承诺",
+      "registration": "仅经过身份验证的用户可参与",
+      "nurse": "护士和心理咨询师提供支持",
+      "support": "24小时多语言支持"
+    }
+  },
+  "auth": {
+    "loginTitle": "登录",
+    "registerTitle": "注册",
+    "email": "电子邮箱",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "forgotPassword": "忘记密码？",
+    "loginWithLine": "使用LINE登录",
+    "loginWithFacebook": "使用Facebook登录",
+    "noAccount": "还没有账户？",
+    "hasAccount": "已有账户？",
+    "orContinueWith": "或者通过以下方式"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "请告诉我们关于你的信息",
+      "name": "你的姓名",
+      "nationality": "国籍",
+      "nativeLanguage": "母语"
+    },
+    "step2": {
+      "title": "关于你在日本的生活",
+      "yearsInJapan": "在日年数",
+      "visaType": "签证类型",
+      "prefecture": "居住都道府县"
+    },
+    "step3": {
+      "title": "选择你感兴趣的社区",
+      "description": "我们将为你推荐匹配的社区。可以多选。"
+    },
+    "step4": {
+      "title": "你遇到了什么困难？",
+      "description": "告诉我们，以便我们提供适当的支持。"
+    },
+    "step5": {
+      "title": "准备就绪！",
+      "description": "设置完成。让我们在Belong上找到新的连接吧。"
+    },
+    "progress": "步骤 {current}/{total}"
+  },
+  "home": {
+    "greeting": "你好，{name}",
+    "todayMessage": "今天也辛苦了。请记住，你并不孤单。",
+    "mood": {
+      "title": "今天心情怎么样？",
+      "great": "非常好",
+      "good": "不错",
+      "okay": "一般",
+      "bad": "不太好",
+      "terrible": "很糟糕"
+    },
+    "recentActivity": "最近动态",
+    "upcomingEvents": "即将举办的活动",
+    "quickActions": "快捷操作"
+  },
+  "community": {
+    "title": "社区",
+    "join": "加入",
+    "leave": "退出",
+    "members": "成员",
+    "channels": "频道",
+    "sendMessage": "发送消息",
+    "typeMessage": "输入消息...",
+    "translate": "翻译",
+    "helpButton": "求助",
+    "categories": {
+      "nationality": "按国籍",
+      "region": "按地区",
+      "industry": "按行业",
+      "interest": "兴趣爱好",
+      "support": "互助支持",
+      "newcomer": "新来者"
+    }
+  },
+  "aiChat": {
+    "title": "AI支持聊天",
+    "subtitle": "用母语咨询签证、医疗、日常生活等问题",
+    "placeholder": "需要帮助吗？随时问我...",
+    "thinking": "思考中...",
+    "suggestions": [
+      "在留资格更新手续怎么办？",
+      "附近有支持外语的医院吗？",
+      "怎么报税？",
+      "孩子入学手续怎么办？"
+    ]
+  },
+  "events": {
+    "title": "活动",
+    "upcoming": "即将举办的活动",
+    "past": "过往活动",
+    "register": "报名",
+    "registered": "已报名",
+    "attendees": "参加者",
+    "online": "线上",
+    "inPerson": "线下",
+    "hybrid": "线上线下结合",
+    "free": "免费",
+    "types": {
+      "meetup": "交流会",
+      "workshop": "研讨会",
+      "careerFair": "招聘会",
+      "cultural": "文化活动",
+      "nihongo": "日语课堂",
+      "mentalHealth": "心理健康",
+      "newcomer": "新人欢迎会"
+    }
+  },
+  "profile": {
+    "title": "个人资料",
+    "editProfile": "编辑资料",
+    "subscription": "订阅",
+    "currentPlan": "当前方案",
+    "upgradePlan": "升级方案",
+    "lonelinessScore": "孤独感评分"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "common": {
+    "appName": "Belong",
+    "tagline": "Kamu tidak sendirian. Ini tempatmu.",
+    "login": "Masuk",
+    "register": "Daftar",
+    "logout": "Keluar",
+    "home": "Beranda",
+    "community": "Komunitas",
+    "events": "Acara",
+    "aiChat": "Obrolan AI",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "search": "Cari",
+    "cancel": "Batal",
+    "save": "Simpan",
+    "next": "Selanjutnya",
+    "back": "Kembali",
+    "submit": "Kirim",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "success": "Berhasil",
+    "close": "Tutup",
+    "seeMore": "Lihat Selengkapnya",
+    "joinNow": "Gabung Sekarang"
+  },
+  "landing": {
+    "hero": {
+      "title": "Kamu tidak sendirian. Ini tempatmu.",
+      "subtitle": "Platform koneksi, dukungan, dan pertumbuhan untuk warga asing yang tinggal di Jepang",
+      "cta": "Mulai Gratis"
+    },
+    "features": {
+      "community": {
+        "title": "Komunitas Multikultural",
+        "description": "Terhubung dengan orang-orang dari kewarganegaraan, wilayah, atau industri yang sama untuk berbagi informasi dan saling membantu"
+      },
+      "aiSupport": {
+        "title": "Dukungan AI Multibahasa",
+        "description": "Konsultasikan masalah visa, kesehatan, dan kehidupan sehari-hari dengan AI dalam bahasa ibu Anda"
+      },
+      "events": {
+        "title": "Acara & Pertemuan",
+        "description": "Ikuti pertemuan, lokakarya, dan acara sosial secara online maupun langsung"
+      },
+      "career": {
+        "title": "Dukungan Karier",
+        "description": "Dapatkan dukungan untuk pengembangan karier dan pencarian kerja di Jepang"
+      }
+    },
+    "diagnosis": {
+      "title": "Cek Mandiri Tingkat Kesepian",
+      "description": "Jawab 5 pertanyaan singkat untuk memahami kondisi Anda",
+      "start": "Mulai Cek Mandiri",
+      "question1": "Seberapa sering Anda merasa kurang memiliki teman?",
+      "question2": "Seberapa sering Anda merasa dikucilkan?",
+      "question3": "Seberapa sering Anda merasa terisolasi dari orang lain?",
+      "question4": "Seberapa sering Anda merasa sendirian?",
+      "question5": "Seberapa sering Anda merasa sulit mencari teman?",
+      "never": "Tidak pernah",
+      "rarely": "Jarang",
+      "sometimes": "Kadang-kadang",
+      "often": "Sering",
+      "always": "Selalu",
+      "result": {
+        "low": "Skor kesepian Anda rendah. Hargai hubungan sosial yang Anda miliki saat ini. Mau memperluas jaringan Anda lebih lanjut dengan Belong?",
+        "medium": "Skor kesepian Anda sedang. Membangun beberapa koneksi lagi bisa membuat Anda merasa lebih nyaman. Coba bergabung dengan komunitas Belong.",
+        "high": "Skor kesepian Anda tinggi. Anda tidak harus menghadapinya sendiri. Komunitas dan dukungan Belong siap membantu Anda."
+      }
+    },
+    "pricing": {
+      "title": "Paket Harga",
+      "free": {
+        "name": "FREE",
+        "price": "¥0/bulan",
+        "features": ["Jelajahi komunitas", "Obrolan AI (5 kali/bulan)", "Lihat informasi acara"]
+      },
+      "basic": {
+        "name": "BASIC",
+        "price": "¥500/bulan",
+        "features": ["Bergabung & posting di komunitas", "Obrolan AI (30 kali/bulan)", "Ikut acara", "Cek mandiri tingkat kesepian"]
+      },
+      "standard": {
+        "name": "STANDARD",
+        "price": "¥1.500/bulan",
+        "features": ["Akses penuh komunitas", "Obrolan AI tanpa batas", "Pendaftaran acara prioritas", "Dukungan kesehatan mental", "Konsultasi karier"]
+      },
+      "premium": {
+        "name": "PREMIUM",
+        "price": "¥3.000/bulan",
+        "features": ["Semua fitur", "Obrolan AI tanpa batas (respons prioritas)", "Mentoring 1-on-1", "Konsultasi ahli", "Pencocokan karier", "Dukungan pelanggan prioritas"]
+      }
+    },
+    "testimonials": {
+      "title": "Testimoni Pengguna",
+      "items": [
+        {
+          "name": "Nguyen Thi Hanh",
+          "country": "Vietnam",
+          "text": "Saya merasa kesepian selama 3 tahun sejak datang ke Jepang. Saya bergabung dengan komunitas Vietnam di Belong dan mendapat teman. Sekarang kami bertemu setiap akhir pekan."
+        },
+        {
+          "name": "Zhang Wei",
+          "country": "Tiongkok",
+          "text": "Bahasa Jepang saya belum cukup baik dan saya kesulitan dengan urusan administrasi. Bisa berkonsultasi dalam bahasa Mandarin melalui AI chat sangat membantu."
+        },
+        {
+          "name": "Andre Santos",
+          "country": "Brasil",
+          "text": "Ketika saya bingung dengan karier di Jepang, saya bertemu orang-orang dari industri yang sama di acara Belong. Saya berhasil pindah kerja dan sangat bersyukur."
+        }
+      ]
+    },
+    "trust": {
+      "title": "Komitmen Keamanan & Keselamatan",
+      "registration": "Hanya pengguna terverifikasi yang dapat berpartisipasi",
+      "nurse": "Dukungan dari perawat dan konselor",
+      "support": "Dukungan multibahasa 24/7"
+    }
+  },
+  "auth": {
+    "loginTitle": "Masuk",
+    "registerTitle": "Daftar",
+    "email": "Alamat Email",
+    "password": "Kata Sandi",
+    "confirmPassword": "Konfirmasi Kata Sandi",
+    "forgotPassword": "Lupa kata sandi?",
+    "loginWithLine": "Masuk dengan LINE",
+    "loginWithFacebook": "Masuk dengan Facebook",
+    "noAccount": "Belum punya akun?",
+    "hasAccount": "Sudah punya akun?",
+    "orContinueWith": "Atau lanjutkan dengan"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Ceritakan tentang diri Anda",
+      "name": "Nama Anda",
+      "nationality": "Kewarganegaraan",
+      "nativeLanguage": "Bahasa Ibu"
+    },
+    "step2": {
+      "title": "Tentang kehidupan Anda di Jepang",
+      "yearsInJapan": "Tahun di Jepang",
+      "visaType": "Jenis Visa",
+      "prefecture": "Prefektur Tempat Tinggal"
+    },
+    "step3": {
+      "title": "Pilih komunitas yang Anda minati",
+      "description": "Kami akan merekomendasikan komunitas yang cocok untuk Anda. Anda dapat memilih beberapa."
+    },
+    "step4": {
+      "title": "Apa yang sedang Anda hadapi?",
+      "description": "Beri tahu kami agar kami dapat memberikan dukungan yang tepat."
+    },
+    "step5": {
+      "title": "Siap!",
+      "description": "Pengaturan selesai. Mari temukan koneksi baru di Belong."
+    },
+    "progress": "Langkah {current}/{total}"
+  },
+  "home": {
+    "greeting": "Halo, {name}",
+    "todayMessage": "Anda sedang melakukan yang terbaik hari ini. Ingat, Anda tidak sendirian.",
+    "mood": {
+      "title": "Bagaimana perasaan Anda hari ini?",
+      "great": "Sangat Baik",
+      "good": "Baik",
+      "okay": "Biasa",
+      "bad": "Kurang Baik",
+      "terrible": "Sangat Buruk"
+    },
+    "recentActivity": "Aktivitas Terbaru",
+    "upcomingEvents": "Acara Mendatang",
+    "quickActions": "Aksi Cepat"
+  },
+  "community": {
+    "title": "Komunitas",
+    "join": "Gabung",
+    "leave": "Keluar",
+    "members": "Anggota",
+    "channels": "Kanal",
+    "sendMessage": "Kirim Pesan",
+    "typeMessage": "Ketik pesan...",
+    "translate": "Terjemahkan",
+    "helpButton": "Minta Bantuan",
+    "categories": {
+      "nationality": "Berdasarkan Kewarganegaraan",
+      "region": "Berdasarkan Wilayah",
+      "industry": "Berdasarkan Industri",
+      "interest": "Hobi & Minat",
+      "support": "Dukungan",
+      "newcomer": "Pendatang Baru"
+    }
+  },
+  "aiChat": {
+    "title": "Obrolan Dukungan AI",
+    "subtitle": "Tanyakan tentang visa, kesehatan, kehidupan sehari-hari, dan lainnya dalam bahasa ibu Anda",
+    "placeholder": "Butuh bantuan? Silakan bertanya...",
+    "thinking": "Sedang berpikir...",
+    "suggestions": [
+      "Cara memperpanjang status tinggal",
+      "Cari rumah sakit terdekat yang mendukung bahasa asing",
+      "Bagaimana cara lapor pajak?",
+      "Prosedur pendaftaran sekolah untuk anak"
+    ]
+  },
+  "events": {
+    "title": "Acara",
+    "upcoming": "Acara Mendatang",
+    "past": "Acara Sebelumnya",
+    "register": "Daftar",
+    "registered": "Terdaftar",
+    "attendees": "Peserta",
+    "online": "Online",
+    "inPerson": "Langsung",
+    "hybrid": "Hibrida",
+    "free": "Gratis",
+    "types": {
+      "meetup": "Pertemuan",
+      "workshop": "Lokakarya",
+      "careerFair": "Bursa Kerja",
+      "cultural": "Acara Budaya",
+      "nihongo": "Kelas Bahasa Jepang",
+      "mentalHealth": "Kesehatan Mental",
+      "newcomer": "Sambutan Pendatang Baru"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "editProfile": "Edit Profil",
+    "subscription": "Langganan",
+    "currentPlan": "Paket Saat Ini",
+    "upgradePlan": "Upgrade Paket",
+    "lonelinessScore": "Skor Kesepian"
+  }
+}
